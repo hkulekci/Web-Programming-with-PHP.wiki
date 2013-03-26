@@ -47,21 +47,21 @@ Bir örnek ile buraya kadar öğrendiklerimiz toparlayalım.
    ...
 </body>
 </html>
-
 ```
-
+  
 * div
 * p
 * a
 * span
 * strong
-
+  
 * form
 
-
+  
 
 * http://tr.wikipedia.org/wiki/HTML
 * http://www.w3schools.com/html/default.asp
 * http://www.belgeler.org/hpm/html-php-mysql-giris.html
+* http://web.inonu.edu.tr/~tozceyhan/pdfs/HTML.pdf
 
  
