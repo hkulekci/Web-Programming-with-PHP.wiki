@@ -9,20 +9,26 @@ HTML (Hypertext Markup Language) diğer bir adıyla Zengin Metin İşaret Dili; 
 
 HTML dilinde açtığını kapat mantığı geçerlidir. Hangi tag'ı açıyorsak onu kapatmalıyız. Örneğin; <tag>....</tag> Bir HTML <html> ile başlar </html> ile biter.
 İlk örnek:
+```
 <html>
 Merhaba
 </html>
+```
 Seçtiğimiz editör'e yazdıktan sonra 'dosya_adi.html' yada 'dosya_adi.htm' olarak kaydedip, browser'a path'ini yazıp çalıştırıyoruz. HTML genel bir iskelet yapısı mevcuttur ve HTML PHP,javascript, jquery, ajax, css gibi bir çok dile de ev sahipliği yapmaktadır. Genel iskelet:
-```<html>
+```
+<html>
  <head>
   <title>
   </title>
    <body>
    </body>
  </head>
-</html>```
-_**<html>..</html>:**_ Bu tag, bir web sayfasında bulunan ilk tagdır. Bu tag bize bir html dosyası yani web sayfası olduğunu gösterir. Bütün taglar tagının içerisinde yazılır.Bu tagın hiç parametresi yoktur.
+</html>
+```
+
+<html>..</html>: Bu tag, bir web sayfasında bulunan ilk tagdır. Bu tag bize bir html dosyası yani web sayfası olduğunu gösterir. Bütün taglar tagının içerisinde yazılır.Bu tagın hiç parametresi yoktur.
 _**<head>..</head>:**_ Bu tag, html genel iskeletinin başını oluşturur. Tagları arasına yazılacak herhangi bir şey sayfada görünmez. Bu tagın içine javascript,php,css kodları eklenir. Bu tagın hiç parametresi yoktur. Javascript ve CSS kodları HTML'e tanıtmak için aşağıdaki kodu inceleyin. Örneğin:
+```
 <head>
  <sript>
   "Javascript kodu"
@@ -30,5 +36,6 @@ _**<head>..</head>:**_ Bu tag, html genel iskeletinin başını oluşturur. Tagl
  <style>
  </style>
 </head>
+```
 _**<title>Başlık</title>:**_ Bu tag'ın içinde yazılan web sayfanızın başlığı olacaktır ve browser penceresinin başlık çubuğunda görünecektir. tagı tagının içerisinde yazılır.
 _**<body>..</body>:**_ Bu tag, web sayfasının görünen bütün formların, yazıların, resimlerin içine yerleştirildiği tagdır. Bu tagın içinde kullanılan elemanları, özellikleri, formatları www.w3schools.com'dan inceleyebilirsiniz.
